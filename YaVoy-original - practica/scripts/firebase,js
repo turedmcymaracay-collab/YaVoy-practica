@@ -1,0 +1,36 @@
+// ===============================
+// 🔹 Firebase Backend YaVoy (v8)
+// ===============================
+
+// Configuración de Firebase
+var firebaseConfig = {
+  apiKey: "AIzaSyCk2e92awuAsyULKbuhECHc7k94yMfOI70",
+  authDomain: "yavoybackend.firebaseapp.com",
+  projectId: "yavoybackend",
+  storageBucket: "yavoybackend.appspot.com",
+  messagingSenderId: "343437257404",
+  appId: "1:343437257404:web:f986a62a1901bc8ce1feb9",
+  measurementId: "G-Q7CXKHFVND"
+};
+
+// Inicializar Firebase
+firebase.initializeApp(firebaseConfig);
+
+// Inicializar Firestore
+var db = firebase.firestore();
+
+// ===============================
+// 🔹 GUARDAR COMANDA EN FIREBASE
+// ===============================
+function guardarComandaFirebase(comanda) {
+  return db.collection("comandas")
+    .add(comanda)
+    .then(function () {
+      console.log("✅ Comanda guardada en Firebase");
+      return true;
+    })
+    .catch(function (error) {
+      console.error("❌ Error guardando comanda:", error);
+      return false;
+    });
+}

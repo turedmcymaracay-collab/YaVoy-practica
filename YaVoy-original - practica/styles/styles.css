@@ -1,0 +1,231 @@
+/* ---------- ESTILOS BASE ---------- */
+body {
+  margin: 0;
+  background: #000000;
+  color: #bd0000;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+
+/* Contenedor general */
+.app-container {
+  padding: 20px;
+}
+
+/* Logo */
+.logo {
+  width: 250px;
+  margin-top: 40px;
+}
+
+
+/* Slogan */
+.slogan {
+  font-size: 2.0rem;
+  margin-bottom: 40px;
+  color: #ffffff;
+}
+
+/* ---------- BOTONES HOME (Aliado / Central) ---------- */
+.btn-home {
+  background: #ffd700;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 14px 20px;
+  width: 85%;
+  max-width: 350px;
+  border-radius: 8px;
+}
+
+.btn-home:hover {
+  background: #bd0000;
+  color: #fff;
+}
+
+.btn-home .icono {
+  width: 18px;
+  height: 18px;
+}
+
+/* Botón pequeño para marcar como entregado */
+.btn-entregado {
+  background: #00ff00;
+  color: #000;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  margin-top: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-entregado:hover {
+  background: #00cc00;
+}
+
+/* ---------- PANEL ---------- */
+.panel {
+  margin-top: 20px;
+}
+
+/* ---------- FORMULARIO ---------- */
+form {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 380px;
+  margin: auto;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: none;
+  height: 90px;
+}
+
+label {
+  text-align: left;
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 4px;
+  color: #ffd700;
+}
+
+/* ---------- TARJETAS / PEDIDOS ---------- */
+.card {
+  background: #111;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px auto;
+  width: 90%;
+  max-width: 380px;
+  border: 1px solid #333;
+  color: #ffd700;
+}
+
+/* ---------- CAJAS DE PEDIDOS (Pedidos y Historial) ---------- */
+.pedido-box {
+  background: #111;
+  padding: 15px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 380px;
+  margin: 15px auto;
+  color: #fff;
+  border: 1px solid #444;
+  text-align: left;
+  line-height: 1.4rem;
+}
+
+/* Pedido entregado */
+.pedido-box.entregado {
+  background: #1a1a1a;
+  border-left: 4px solid #00ff00;
+  color: #aaa;
+  text-decoration: line-through;
+}
+
+/* Para historial: más elegante */
+.pedido-box.historial {
+  background: #0a0a0a;
+  border-left: 4px solid #ffd700;
+  padding: 18px;
+}
+
+/* ---------- CONTENEDOR DEL HISTORIAL ---------- */
+#historial-contenedor {
+  margin-top: 20px;
+}
+
+/* ---------- INPUT DE FECHAS (Filtros) ---------- */
+input[type="date"] {
+  background: #111;
+  color: #ffd700;
+  border: 1px solid #333;
+  padding: 12px;
+  border-radius: 6px;
+  width: 90%;
+  max-width: 280px;
+}
+
+/* ---------- TITULARES ---------- */
+h2 {
+  color: #ffd700;
+  margin-bottom: 20px;
+}
+
+/* ---------- TEXTO DE CAMPOS ---------- */
+strong {
+  color: #ffd700;
+}
+
+#main-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+/* ---------- BOTONES FORMULARIO COMANDA ---------- */
+.botones-comanda {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 380px;
+  margin: 20px auto 0;
+}
+
+.botones-comanda .btn-home {
+  width: 100%;
+  max-width: 100%;
+  font-size: 1rem;
+}
+
+/* Contenedor del formulario */
+.form-comanda {
+  width: 90%;          /* Ocupa 90% del contenedor padre */
+  max-width: 500px;    /* Para que no se estire demasiado en pantallas grandes */
+  margin: 0 auto;      /* Centrado horizontal */
+  display: flex;
+  flex-direction: column;
+  gap: 12px;           /* Espacio entre campos */
+}
+
+/* Labels del formulario */
+.form-comanda label {
+  text-align: left;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+/* Campos del formulario */
+.form-comanda input,
+.form-comanda textarea,
+.form-comanda select {
+  width: 100%;           /* Ocupa todo el ancho del div */
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+  box-sizing: border-box; /* Evita que padding rompa el ancho */
+}
+
+/* Textareas más altas */
+.form-comanda textarea {
+  height: 80px;
+  resize: none;
+}

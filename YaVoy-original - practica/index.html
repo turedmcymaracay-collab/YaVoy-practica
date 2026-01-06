@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YaVoy</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles/styles.css">
+
+  <!-- Manifest -->
+  <link rel="manifest" href="public/manifest.json">
+
+  <!-- Icono para iPhone/iPad -->
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+</head>
+
+<body>
+
+  <div class="app-container">
+    <img src="assets/icons/icon-192.png" alt="YaVoy Logo" class="logo">
+    <p class="slogan">Tu asistente inteligente</p>
+    <div id="main-panel"></div>
+  </div>
+  
+  <!-- Firebase v8 (JS clásico, SIN módulos) -->
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+
+  <!--firebase-->
+  <script src="scripts/firebase.js"></script>
+
+  <!-- JS PRINCIPAL DE TU PWA -->
+  <script src="scripts/app.js"></script>
+
+  <!-- Service Worker -->
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("public/service-worker-copia.js");
+    }
+  </script>
+
+</body>
+</html>
